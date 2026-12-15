@@ -1,0 +1,5 @@
+- insert:
+    - id: workbuddy-credits-statusbar
+      name: dsh-workbuddy-credits-statusbar
+      config:
+        provider: workbuddy
